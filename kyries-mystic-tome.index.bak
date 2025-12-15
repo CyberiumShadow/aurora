@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index>
+	<info>
+		<name>Kyrie's Mystic Tome of Magical Girls</name>
+		<description>This document contains information for playing the magical girl class. Inside, you will find class features, a class table, five subclasses, new features inspired by magical girls, new spells, magic items, and artifacts.</description>
+		<author url="https://www.dmsguild.com/en/browse?author=%22John%20Sanders%22">John Sanders</author>
+		<update version="0.0.1">
+			<file name="kyries-mystic-tome.index" url="https://raw.githubusercontent.com/cyberiumshadow/aurora/main/kyries-mystic-tome.index" />
+		</update>
+	</info>
+	<files>
+		<file name="source.xml" url="https://raw.githubusercontent.com/cyberiumshadow/aurora/main/kyries-mystic-tome/source.xml" />
+
+		<!-- classes -->
+		<file name="class-magical-girl.xml" url="https://raw.githubusercontent.com/cyberiumshadow/aurora/main/kyries-mystic-tome/classes/class-magical-girl.xml" />
+	</files>
+</index>

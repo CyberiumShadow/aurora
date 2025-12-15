@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+    <info>
+        <name>Magical Girl</name>
+        <description>The Magical Girl Class.</description>
+        <author url="https://www.dmsguild.com/en/product/419494/kyrie-s-mystic-tome-of-magical-girls">John Sanders</author>
+        <update version="0.0.1">
+            <file name="class-magical-girl.xml" url="https://raw.githubusercontent.com/cyberiumshadow/aurora/main/kyries-mystic-tome/classes/class-magical-girl.xml" />
+        </update>
+    </info>
+    <element name="Magical Girl" type="Class" source="Kyrie's Mystic Tome of Magical Girls" id="ID_KYRIE_CLASS_MAGICAL_GIRL">
+        <description>
+            <p>DANCING ACROSS THE CLOUDS AS WINGS OF innocence carry her through the sky, a young girl flies, knowing that the key to her heart can grant her the magic and freedom to do what is right.</p>
+            <p class="indent">With staff in hand, a maiden does battle with the forces of darkness. The pink petals of cherry blossoms scatter through the air as they collide.</p>
+            <p class="indent">As her friends lie defeated around her, she calls upon a power dwelling deep within her heart. By conjuring radiant light, her allies can find it in them to stand once more, and with the power of love and friendship, they will grasp that brighter tomorrow.</p>
+            <p class="indent">Despite the name or implications, a magical girl can be almost anyone. With an innate will for love, justice, and friendship, these people range from mystical warriors to wayward innocents seeking self-discovery.</p>
+            <h4>Key to Transformation</h4>
+            <p>While not something every magical girl needs or even has, channeling this raw, innate magical power from the heart causes one's appearance to reflect the magic itself. This transformation can cause their hair, height, , gender, clothing, etc., to transform into a representation of the power hidden deep within their heart. Some magical girls already strongly embody their magical selves, causing only simple items, clothing, or hair color to change.</p>
+            <p class="indent">Magical girl initiates will often use a catalyst for their transformation. This catalyst can be a simple item or trinket unlocked with a special command word or even a full incantation.</p>
+            <h4>Champions of Love and Justice</h4>
+            <p>The true power of a magical girl comes from the purity of their heart. Without this most simple aspect, many people fail to become the magical girl they hold at the very core of their soul. While this typically means they simply graduate from being a magical girl, some who turn to darker paths and stain their hearts with blackness will often become the very monsters they once fought against, if not the more frightful dark magical girl.</p>
+            <h3>CLASS FEATURES</h3>
+            <p>As a magical girl, you gain the following class features.</p>
+            <h5 class="caption">HIT POINTS</h5>
+			<ul class="unstyled">
+				<li><strong>Hit Dice:</strong> 1d6 per magical girl level</li>
+				<li><strong>Hit Points at 1st Level:</strong> 6 + your Constitution modifier</li>
+				<li><strong>Hit Points at Higher Levels:</strong> 1d6 (or 4) + your Constitution modifier per magical girl level after 1st</li>
+			</ul>
+            <h5 class="caption">PROFICIENCIES</h5>
+			<ul class="unstyled mb">
+				<li><strong>Armor:</strong> Light armor</li>
+				<li><strong>Weapons:</strong> Simple weapons</li>
+				<li><strong>Tools:</strong> Disguise kit</li>
+			</ul>
+			<ul class="unstyled">
+				<li><strong>Saving Throws:</strong> Wisdom, Charisma</li>
+				<li><strong>Skills:</strong> Choose two from Acrobatics, Athletics, Insight, Nature, and Persuasion</li>
+			</ul>
+			<h5 class="caption">EQUIPMENT</h5>
+			<p>You start with the following equipment, in addition to the equipment granted by your background:</p>
+			<ul>
+				<li><i>(a)</i> Leather armor, <i>(b)</i> chain shirt and shield (if proficient)</li>
+				<li><i>(a)</i> A simple weapon, <i>(b)</i> a martial weapon (if proficient)</li>
+                <li><i>(a)</i> A scholar's pack or <i>(b)</i> an explorer's pack</li>
+				<li>A disguise kit</li>
+			</ul>
+			<h5 class="caption">THE MAGICAL GIRL</h5>
+			<table class="class-features">
+				<thead>
+					<tr><td class="col-5">Level</td><td class="col-10">Proficiency Bonus</td><td class="left">Features</td><td class="left">Circle Radius</td><td class="col-10">Cantrips Known</td><td class="col-10">Spells Known</td><td>1st</td><td>2nd</td><td>3rd</td><td>4th</td><td>5th</td><td>6th</td><td>7th</td><td>8th</td><td>9th</td></tr>
+				</thead>
+				<tr><td> 1st</td><td>+2</td><td class="left">Spellcasting, Heart Spells, Magical Promise</td><td>10ft.</td><td>4</td><td>1</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td> 2nd</td><td>+2</td><td class="left">Magical Promise Feature</td><td>10ft.</td><td>4</td><td>2</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td> 3rd</td><td>+2</td><td class="left">Magical Incantation</td><td>10ft.</td><td>4</td><td>3</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td> 4th</td><td>+2</td><td class="left">Ability Score Improvement</td><td>10ft.</td><td>5</td><td>3</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td> 5th</td><td>+3</td><td class="left">Magical Incantation</td><td>10ft.</td><td>5</td><td>4</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td> 6th</td><td>+3</td><td class="left">Magical Promise Feature</td><td>10ft.</td><td>5</td><td>4</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td> 7th</td><td>+3</td><td class="left">—</td><td>15ft.</td><td>5</td><td>5</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td> 8th</td><td>+3</td><td class="left">Ability Score Improvement</td><td>15ft.</td><td>5</td><td>5</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td> 9th</td><td>+4</td><td class="left">—</td><td>15ft.</td><td>5</td><td>6</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td>10th</td><td>+4</td><td class="left">Magical Incantation</td><td>15ft.</td><td>5</td><td>6</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td>11th</td><td>+4</td><td class="left">—</td><td>20ft.</td><td>6</td><td>7</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td>12th</td><td>+4</td><td class="left">Ability Score Improvement</td><td>20ft.</td><td>6</td><td>7</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td>13th</td><td>+5</td><td class="left">Magical Incantation</td><td>20ft.</td><td>6</td><td>8</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>—</td><td>—</td></tr>
+				<tr><td>14th</td><td>+5</td><td class="left">Magical Promise Feature</td><td>20ft.</td><td>6</td><td>9</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>—</td><td>—</td></tr>
+				<tr><td>15th</td><td>+5</td><td class="left">—</td><td>25ft.</td><td>6</td><td>10</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>—</td></tr>
+				<tr><td>16th</td><td>+5</td><td class="left">Ability Score Improvement</td><td>25ft.</td><td>6</td><td>11</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>—</td></tr>
+				<tr><td>17th</td><td>+6</td><td class="left">—</td><td>25ft.</td><td>6</td><td>12</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+				<tr><td>18th</td><td>+6</td><td class="left">Magical Promise Feature</td><td>25ft.</td><td>6</td><td>13</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+				<tr><td>19th</td><td>+6</td><td class="left">Ability Score Improvement</td><td>30ft.</td><td>6</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td></tr>
+				<tr><td>20th</td><td>+6</td><td class="left">Magical Princess</td><td>30ft.</td><td>6</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td><td>1</td><td>1</td></tr>
+			</table>
+            <div element="ID_KYRIE_CLASS_FEATURE_MAGICAL_GIRL_SPELLCASTING_MAGICAL_GIRL" />
+<!-- 			<div element="ID_KYRIE_CLASS_FEATURE_MAGICAL_GIRL_MAGICAL_PROMISE" />
+			<div element="ID_KYRIE_CLASS_FEATURE_MAGICAL_GIRL_MAGICAL_INCANTATION" />
+			<div element="ID_KYRIE_CLASS_FEATURE_MAGICAL_GIRL_ABILITYSCOREIMPROVEMENT_MAGICAL_GIRL" />
+			<div element="ID_KYRIE_CLASS_FEATURE_MAGICAL_GIRL_MAGICAL_PRINCESS" /> -->
+        </description>        
+		<sheet display="false">
+			<description>A scholarly magic-user capable of manipulating the structures of reality.</description>
+		</sheet>
+		<setters>
+			<set name="short">A scholarly magic-user capable of manipulating the structures of reality.</set>
+			<set name="hd">d6</set>
+		</setters>
+        <rules>
+			<grant type="Class Feature" id="ID_KYRIE_CLASS_FEATURE_MAGICAL_GIRL_SPELLCASTING_MAGICAL_GIRL" level="1"/>
+<!-- 			<grant type="Class Feature" id="ID_KYRIE_CLASS_FEATURE_MAGICAL_GIRL_MAGICAL_PROMISE" level="1" />
+			<grant type="Class Feature" id="ID_KYRIE_CLASS_FEATURE_MAGICAL_GIRL_MAGICAL_INCANTATION" level="3" />
+			<grant type="Class Feature" id="ID_KYRIE_CLASS_FEATURE_MAGICAL_GIRL_ABILITYSCOREIMPROVEMENT_MAGICAL_GIRL" level="4" />
+			<grant type="Class Feature" id="ID_KYRIE_CLASS_FEATURE_MAGICAL_GIRL_MAGICAL_PRINCESS" level="20" /> -->
+		</rules>
+    </element>
+	<element name="Spellcasting" type="Class Feature" source="Kyrie's Mystic Tome of Magical Girls" id="ID_KYRIE_CLASS_FEATURE_MAGICAL_GIRL_SPELLCASTING_MAGICAL_GIRL">
+		<description>
+			<p>Your heart and will are the conduit for the power deep in your soul. See chapter 10 of the PHB for general rules of spellcasting.</p>
+			<h5>CANTRIPS</h5>
+			<p>At 1st level, you know four cantrips of your choice from the magical girl spell list. You learn additional cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Magical Girl table.</p>
+			<h5>SPELL SLOTS</h5>
+			<p>The Magical Girl table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these magical girl spells, you must expend a spell slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest.</p>
+			<h5>SPELLS KNOWN OF 1ST LEVEL AND HIGHER</h5>
+			<p>You know one 1st-level spell of your choice from the magical girl spell list.</p>
+			<p class="indent">The Spells Known column of the Magical Girl table shows when you learn more magical girl spells of your choice. Each of these spells must be of a level for which you have spell slots.</p>
+            <p class="indent">Additionally, when you gain a level in this class, you can choose one of the magical girl spells you know and replace it with another spell from the magical girl spell list, which also must be of a level for which you have spell slots.</p>
+            <h5>SPELLCASTING ABILITY</h5>
+			<p>Wisdom is your spellcasting ability for your magical girl spells. The power of your magic relies on your devotion and attunement to your heart and the hearts of others. You use Wisdom whenever a spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a magical girl spell you cast and when making an attack roll with one</p>
+			<center>
+				<p><strong>Spell save DC</strong> = 8 + your proficiency bonus + your Wisdom modifier</p>
+				<p><strong>Spell attack modifier</strong> = your proficiency bonus + your Wisdom modifier</p>
+			</center>
+			<h5>RITUAL CASTING</h5>
+			<p>You can cast a magical girl spell as a ritual if that spell has the ritual spell tag.</p>
+			<h5>SPELLCASTING FOCUS</h5>
+			<p>Your chosen magical girl subclass determines the spellcasting focus for your magical girl spells</p>
+		</description>
+		<sheet display="false">
+			<description>You can prepare {{Magical Girl:spellcasting:prepare}} spells from the your spellbook. You use an arcane focus to cast spells. and can also cast Magical Girl spells as a ritual.</description>
+		</sheet>
+		<spellcasting name="Magical Girl" ability="Wisdom" prepare="true">
+			<list>Magical Girl</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_RITUAL_CASTING" />
+
+			<stat name="Magical Girl:spellcasting:slots:1" value="2" level="1" />
+			<stat name="Magical Girl:spellcasting:slots:1" value="1" level="2" />
+			<stat name="Magical Girl:spellcasting:slots:1" value="1" level="3" />
+
+			<stat name="Magical Girl:spellcasting:slots:2" value="2" level="3" />
+			<stat name="Magical Girl:spellcasting:slots:2" value="1" level="4" />
+			<stat name="Magical Girl:spellcasting:slots:3" value="2" level="5" />
+			<stat name="Magical Girl:spellcasting:slots:3" value="1" level="6" />
+			<stat name="Magical Girl:spellcasting:slots:4" value="1" level="7" />
+			<stat name="Magical Girl:spellcasting:slots:4" value="1" level="8" />
+			<stat name="Magical Girl:spellcasting:slots:4" value="1" level="9" />
+			<stat name="Magical Girl:spellcasting:slots:5" value="1" level="9" />
+			<stat name="Magical Girl:spellcasting:slots:5" value="1" level="10" />
+			<stat name="Magical Girl:spellcasting:slots:5" value="1" level="18" />
+			<stat name="Magical Girl:spellcasting:slots:6" value="1" level="11" />
+			<stat name="Magical Girl:spellcasting:slots:6" value="1" level="19" />
+			<stat name="Magical Girl:spellcasting:slots:7" value="1" level="13" />
+			<stat name="Magical Girl:spellcasting:slots:7" value="1" level="20" />
+			<stat name="Magical Girl:spellcasting:slots:8" value="1" level="15" />
+			<stat name="Magical Girl:spellcasting:slots:9" value="1" level="17" />
+
+			<stat name="Magical Girl:spellcasting:prepare" value="wisdom:modifier" />
+			<stat name="Magical Girl:spellcasting:prepare" value="level:Magical Girl" />
+
+			<select type="Spell" name="Cantrip (Magical Girl)" supports="$(spellcasting:list), 0" level="1" number="3" spellcasting="Magical Girl" />
+			<select type="Spell" name="Cantrip (Magical Girl)" supports="$(spellcasting:list), 0" level="4" number="1" spellcasting="Magical Girl" />
+			<select type="Spell" name="Cantrip (Magical Girl)" supports="$(spellcasting:list), 0" level="10" number="1" spellcasting="Magical Girl" />
+
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), 1" level="1" number="6" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="2" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="4" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="5" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="6" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="7" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="8" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="9" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="10" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="11" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="12" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="13" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="14" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="15" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="16" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="17" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="18" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="19" number="2" spellcasting="Magical Girl" />
+			<select type="Spell" name="Spellbook (Magical Girl)" supports="$(spellcasting:list), $(spellcasting:slots)" level="20" number="2" spellcasting="Magical Girl" />
+		</rules>
+	</element>
+    <append id="ID_PHB_SPELL_ABSORB_ELEMENTS">
+		<supports>Magical Girl</supports>
+	</append>
+    <append id="ID_PHB_SPELL_BLESS">
+		<supports>Magical Girl</supports>
+	</append>
+    <append id="ID_PHB_SPELL_BURNING_HANDS">
+		<supports>Magical Girl</supports>
+	</append>
+    <append id="ID_PHB_SPELL_CHAOS_BOLT">
+		<supports>Magical Girl</supports>
+	</append>
+    <append id="ID_PHB_SPELL_DETECT_GOOD_AND_EVIL">
+		<supports>Magical Girl</supports>
+	</append>
+    <append id="ID_PHB_SPELL_EARTH_TREMOR">
+		<supports>Magical Girl</supports>
+	</append>
+</elements>

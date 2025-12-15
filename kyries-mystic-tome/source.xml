@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+<!-- 	<info>
+		<update version="0.1">
+			<file name="source.xml" url="https://raw.githubusercontent.com/cyberiumshadow/aurora/main/kyries-mystic-tome/source.xml" />
+		</update>
+	</info> -->
+	<element name="Kyrie's Mystic Tome of Magical Girls" type="Source" source="Kyrie's Mystic Tome of Magical Girls" id="ID_KYRIE_SOURCE_MYSTIC_TOME">
+		<description>
+			This document contains information for playing the magical girl class. Inside, you will find class features, a class table, five subclasses, new features inspired by magical girls, new spells, magic items, and artifacts.
+		</description>
+		<setters>
+			<set name="abbreviation">CRIT</set>
+			<set name="url">https://critrole.com/</set>
+			<set name="author" abbreviation="JS" url="https://www.dmsguild.com/en/product/419494/kyrie-s-mystic-tome-of-magical-girls">John Sanders</set>
+			<set name="third-party">true</set>
+		</setters>
+	</element>
+</elements>
